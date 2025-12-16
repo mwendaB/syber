@@ -1,0 +1,7 @@
+CryptoSafe Ltd.
+Security Audit Report
+Confidential Document
+Date: 2025-12-16
+
+This is a sample document for demonstrating file hashing.
+Hash functions provide data integrity verification.
